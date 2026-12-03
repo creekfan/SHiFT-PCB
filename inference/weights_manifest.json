@@ -1,0 +1,66 @@
+{
+  "base.pt": {
+    "bytes": 9187277,
+    "sha256": "2503b68a4c93bfc142db76d87074f6f1ea9a1801f0738628216f9c7674fa28c9"
+  },
+  "boundary.pt": {
+    "bytes": 1395931,
+    "sha256": "9afb369d0b0abad8efc370845311d580f9e951c27eb641ec20f90c9e915c48fc"
+  },
+  "config.json": {
+    "bytes": 313,
+    "sha256": "f684272ad90bcd9a9a19c4669402f3490b6a3a327ccaaac48086baca3168c916"
+  },
+  "dense.pt": {
+    "bytes": 9198891,
+    "sha256": "b2c12e798efbdb90fc23b4a1fb3331fc1b783774896c2c717cdb4c7e56fa29ef"
+  },
+  "vision/chat_template.json": {
+    "bytes": 5502,
+    "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+  },
+  "vision/config.json": {
+    "bytes": 1505,
+    "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  "vision/configuration.json": {
+    "bytes": 73,
+    "sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9"
+  },
+  "vision/generation_config.json": {
+    "bytes": 269,
+    "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+  },
+  "vision/merges.txt": {
+    "bytes": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  "vision/model-vision.safetensors": {
+    "bytes": 830730632,
+    "sha256": "81ec06fa8b590e8a307e11eea29231e715fc83033ac88f2daba6448b878b36c1"
+  },
+  "vision/model.safetensors.index.json": {
+    "bytes": 21559,
+    "sha256": "344af10aa79ab8db2e9f5e1f4189a4103162214054db42ec50b9b5cca4f7c198"
+  },
+  "vision/preprocessor_config.json": {
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  "vision/tokenizer.json": {
+    "bytes": 7032403,
+    "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  "vision/tokenizer_config.json": {
+    "bytes": 10868,
+    "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+  },
+  "vision/video_preprocessor_config.json": {
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  "vision/vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}

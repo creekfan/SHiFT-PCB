@@ -1,0 +1,1 @@
+"""Pinned DeepPCB demonstration images."""

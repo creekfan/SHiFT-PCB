@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+/weights/
+/outputs/
+/examples/cache/
+/shift-pcb-seed43.zip
+/.shift-weights-*/
